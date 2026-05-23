@@ -1,12 +1,7 @@
 import Database as d
 
 engine = d.Engine.Engine(
-    host="localhost",
-    port="5432",
-    username="postgres",
-    password="1234",
-    dialect="postgre",
-    adapter="psycopg2"
+    "fill the dets"
 )
 
 db = d.Database(engine, "university_db")

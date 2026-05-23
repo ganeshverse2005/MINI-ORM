@@ -2,21 +2,21 @@ class Adapter:
 
     adapdict = {
 
-        # PostgreSQL
+    
         "psycopg2": "postgresql",
         "pg8000": "postgresql",
 
-        # MySQL
+        
         "pymysql": "mysql",
         "mysqlclient": "mysql",
 
-        # SQLite
+     
         "sqlite3": "sqlite",
 
-        # Oracle
+      
         "cx_Oracle": "oracle",
 
-        # SQL Server
+     
         "pyodbc": "sqlserver"
     }
 

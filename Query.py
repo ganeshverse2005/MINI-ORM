@@ -13,7 +13,7 @@ class Query:
     def quote_querygen(adapter, name):
         name = str(name)
 
-        # keep normal names lowercase and unquoted
+   
         if name.replace("_", "").isalnum():
             return name.lower()
 
